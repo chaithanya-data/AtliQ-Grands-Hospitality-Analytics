@@ -1,4 +1,4 @@
-# AtliQ Grands – Hospitality Analytics
+# AtliQ Grands – Exploratory Data Analysis (EDA) with Pandas
 
 ## 📌 Project Overview
 
