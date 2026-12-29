@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-AtliQ Grands is a luxury and business hotel chain with over 20 years of experience in the hospitality industry. Due to increasing competition, the company is facing challenges in maintaining its market share and revenue.
+AtliQ Grands (a imaginary company) is a luxury and business hotel chain with over 20 years of experience in the hospitality industry. Due to increasing competition, the company is facing challenges in maintaining its market share and revenue.
 
 This project uses Python and Pandas to analyze historical hotel booking data, identify business trends, understand hotel performance, and generate insights that can support better business decisions.
 
